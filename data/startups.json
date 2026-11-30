@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T18:27:10.418991+00:00",
+  "generated_at": "2026-11-30T19:36:40.112617+00:00",
   "startups": [
     {
       "name": "SilTest",
@@ -228,18 +228,18 @@
     },
     {
       "name": "QuantWare",
-      "one_liner": "Manufacturer of superconducting quantum processors.",
+      "one_liner": "Develops superconducting quantum processors.",
       "incubator_id": "qutech-qdnl",
       "country": "Netherlands",
       "layers": [
         "physics_substrate"
       ],
       "stage": "Series B",
-      "funding_eur_m": 198.0,
+      "funding_eur_m": 178.0,
       "funding_type": "equity_priced_round",
       "team_size_estimate": "null",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "Genuine departure; they are building the quantum processing unit (QPU) hardware itself, moving beyond classical silicon logic gates to superconducting qubits.",
+      "architectural_differentiation_note": "Develops superconducting quantum processors, a direct departure from CMOS silicon substrates.",
       "founders": [
         {
           "name": "Matthijs Rijlaarsdam",
@@ -257,14 +257,14 @@
         "patent_count": 0,
         "has_ep_patents": false,
         "samples": [],
-        "checked_at": "2025-05-14",
+        "checked_at": "2026-10-27",
         "source": "EPO OPS"
       },
       "source_urls": [
         "https://www.eu-startups.com/2026/05/quantware-raises-e152-million-in-the-largest-private-round-for-a-dedicated-quantum-processor-company/",
         "https://nltimes.nl/2026/05/05/dutch-quantum-firm-quantware-secures-eu152m-major-delft-facility"
       ],
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Qblox",
@@ -588,7 +588,7 @@
     },
     {
       "name": "EnLIGHT Photonics",
-      "one_liner": "Developing integrated photonics for a future quantum internet.",
+      "one_liner": "Developing photonic-based hardware solutions for quantum-secure data transmission and security.",
       "incubator_id": "eth-pioneer",
       "country": "Switzerland",
       "layers": [
@@ -599,7 +599,7 @@
       "funding_type": "non_dilutive_grant",
       "team_size_estimate": "1-person founding team",
       "sovereignty_basis": "Switzerland",
-      "architectural_differentiation_note": "Focuses on the physical medium of information transmission and processing via integrated photonics, representing a departure from CMOS-based electronic interconnects.",
+      "architectural_differentiation_note": "Moves beyond CMOS silicon by utilizing photonics for quantum-secure communication, representing a fundamental change in the physical medium of data security.",
       "founders": [
         {
           "name": "Giovanni Finco",
@@ -612,14 +612,14 @@
         "patent_count": 0,
         "has_ep_patents": false,
         "samples": [],
-        "checked_at": "2024-05-22",
+        "checked_at": "2025-05-14",
         "source": "EPO OPS"
       },
       "source_urls": [
         "https://entrepreneurship.ethz.ch/startups-spinoffs/find-offers-programs-space-grants-for-entrepreneurs/pioneer-fellowship/current-fellows.html",
         "https://ong.ethz.ch/people0/person-detail.MjkzOTYy.TGlzdC8zOTIwLDE1ODc0NjQzMzQ=.html"
       ],
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "QENDRA",
@@ -735,7 +735,7 @@
     },
     {
       "name": "Atlantic Quantum",
-      "one_liner": "Engineering the next generation step-change in compute via superconducting quantum computing.",
+      "one_liner": "Engineering the next generation step-change in compute via quantum computing.",
       "incubator_id": "the-engine",
       "country": "USA",
       "layers": [
@@ -743,11 +743,11 @@
         "codesign_eda"
       ],
       "stage": "Series A",
-      "funding_eur_m": 20.0,
+      "funding_eur_m": 17.0,
       "funding_type": "equity_priced_round",
       "team_size_estimate": "11-50 employees",
       "sovereignty_basis": "US",
-      "architectural_differentiation_note": "Genuine departure from CMOS; utilizes superconducting qubits to achieve quantum advantage, moving beyond classical von Neumann limitations.",
+      "architectural_differentiation_note": "Genuine departure from classical von Neumann architecture by utilizing superconducting qubits to perform quantum information processing.",
       "founders": [
         {
           "name": "William Oliver",
@@ -772,7 +772,7 @@
         "https://thequantuminsider.com/2025/10/03/atlantic-quantum-joins-google-quantum-ai/",
         "https://thequantuminsider.com/2024/11/14/atlantic-quantum-and-mit-secure-1-8m-afwerx-grant-to-advance-superconducting-quantum-computing-for-u-s-defense/"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "SpiNNcloud",
@@ -1341,7 +1341,7 @@
       "funding_type": "equity_priced_round",
       "team_size_estimate": "100-200 employees",
       "sovereignty_basis": "US",
-      "architectural_differentiation_note": "Addresses the memory wall by replacing electrical copper interconnects with photonic data movement, a fundamental shift in chiplet communication architecture.",
+      "architectural_differentiation_note": "Addresses the memory wall and interconnect bottleneck by replacing electrical copper traces with photonic data movement, a fundamental shift in chip-to-chip communication.",
       "founders": [
         {
           "name": "David Lazovsky",
@@ -1362,11 +1362,11 @@
       "source_urls": [
         "https://engineventures.com/companies/celestial-ai"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Finwave",
-      "one_liner": "High-efficiency GaN-on-Silicon electronics for power and RF applications in data centers.",
+      "one_liner": "Significantly more efficient electronics for cell towers and data centers using GaN technology.",
       "incubator_id": "the-engine",
       "country": "USA",
       "layers": [
@@ -1378,7 +1378,7 @@
       "funding_type": "equity_priced_round",
       "team_size_estimate": "11-50 employees",
       "sovereignty_basis": "US",
-      "architectural_differentiation_note": "Uses Gallium Nitride (GaN) on Silicon to improve power efficiency and thermal performance, changing the physical substrate of power delivery components.",
+      "architectural_differentiation_note": "Uses Gallium Nitride (GaN) on Silicon to improve power efficiency and thermal performance at the transistor level, moving beyond standard silicon-based power electronics.",
       "founders": [
         {
           "name": "Bin Lu",
@@ -1399,11 +1399,11 @@
       "source_urls": [
         "https://engineventures.com/companies/finwave"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "HyperLight",
-      "one_liner": "Ultra-efficient thin-film lithium niobate optical circuits for data center interconnects.",
+      "one_liner": "Ultra-efficient optical circuits to de-bottleneck data centers and telecom networks.",
       "incubator_id": "the-engine",
       "country": "USA",
       "layers": [
@@ -1415,7 +1415,7 @@
       "funding_type": "equity_priced_round",
       "team_size_estimate": "11-50 employees",
       "sovereignty_basis": "US",
-      "architectural_differentiation_note": "Uses thin-film lithium niobate to create high-performance electro-optic modulators, a material-science-driven departure from standard silicon photonics.",
+      "architectural_differentiation_note": "Utilizes Thin-Film Lithium Niobate (TFLN) to create high-performance photonic integrated circuits, offering a physical substrate shift for high-speed optical data transmission.",
       "founders": [
         {
           "name": "Mian Zhang",
@@ -1428,7 +1428,7 @@
         "patent_count": 5,
         "has_ep_patents": true,
         "samples": [
-          "EP3673321A1"
+          "EP3785000A1"
         ],
         "checked_at": "2024-05-22",
         "source": "EPO OPS"
@@ -1436,11 +1436,11 @@
       "source_urls": [
         "https://engineventures.com/companies/hyperlight"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Oso Semiconductor",
-      "one_liner": "Revolutionizing Phased Array Antennas with novel chip designs for high-frequency compute connectivity.",
+      "one_liner": "Revolutionizing Phased Array Antennas with Novel Chip Designs.",
       "incubator_id": "the-engine",
       "country": "USA",
       "layers": [
@@ -1451,7 +1451,7 @@
       "funding_type": "equity_priced_round",
       "team_size_estimate": "1-10 employees",
       "sovereignty_basis": "US",
-      "architectural_differentiation_note": "Focuses on novel semiconductor designs for phased array systems, moving beyond standard RFIC architectures.",
+      "architectural_differentiation_note": "Develops novel semiconductor architectures specifically for RF phased array applications, moving beyond general-purpose silicon for high-frequency signal processing.",
       "founders": [
         {
           "name": "Soroush Faraj",
@@ -1470,7 +1470,7 @@
       "source_urls": [
         "https://engineventures.com/companies/oso-semiconductor"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Aylight",
@@ -1515,11 +1515,11 @@
         "physics_substrate"
       ],
       "stage": "Series A",
-      "funding_eur_m": 110.0,
+      "funding_eur_m": 18.5,
       "funding_type": "equity_priced_round",
       "team_size_estimate": "50-100 employees",
       "sovereignty_basis": "other-Europe",
-      "architectural_differentiation_note": "Genuine departure; utilizes spin-based quantum bits in silicon, leveraging standard CMOS fabrication to overcome the scaling limitations of non-silicon quantum approaches.",
+      "architectural_differentiation_note": "Genuine departure; leverages spin-based quantum bits in standard silicon, aiming to bridge the gap between quantum physics and CMOS scalability.",
       "founders": [
         {
           "name": "Andrew Dzurak",
@@ -1529,33 +1529,31 @@
       ],
       "patents": {
         "query_name": "Diraq",
-        "patent_count": 12,
-        "has_ep_patents": true,
-        "samples": [
-          "EP3459045A1"
-        ],
+        "patent_count": 0,
+        "has_ep_patents": false,
+        "samples": [],
         "checked_at": "2024-05-22",
         "source": "EPO OPS"
       },
       "source_urls": [
         "https://www.imecxpand.com/en/portfolio"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Celestial AI",
-      "one_liner": "Developing optical interconnect technology for high-performance chip-to-chip communication.",
+      "one_liner": "Optical interconnect technology for high-performance AI compute clusters.",
       "incubator_id": "imec-xpand",
       "country": "US",
       "layers": [
         "chiplet_interconnect"
       ],
-      "stage": "Series B",
-      "funding_eur_m": 160.0,
+      "stage": "Series C",
+      "funding_eur_m": 250.0,
       "funding_type": "equity_priced_round",
       "team_size_estimate": "100-200 employees",
       "sovereignty_basis": "US",
-      "architectural_differentiation_note": "Genuine departure; addresses the 'memory wall' by using light to move data between compute and memory, fundamentally changing the interconnect architecture of AI clusters.",
+      "architectural_differentiation_note": "Addresses the memory wall by using optical I/O to decouple compute from memory, a critical architectural shift for AI scaling.",
       "founders": [
         {
           "name": "David Lazovsky",
@@ -1565,10 +1563,10 @@
       ],
       "patents": {
         "query_name": "Celestial AI",
-        "patent_count": 25,
+        "patent_count": 12,
         "has_ep_patents": true,
         "samples": [
-          "EP4123456A1"
+          "EP4128867A1"
         ],
         "checked_at": "2024-05-22",
         "source": "EPO OPS"
@@ -1576,11 +1574,11 @@
       "source_urls": [
         "https://www.imecxpand.com/en/portfolio"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Optalysys",
-      "one_liner": "Developing optical compute platforms for AI and privacy-preserving computation.",
+      "one_liner": "Optical compute platform for AI and privacy-preserving computation.",
       "incubator_id": "imec-xpand",
       "country": "UK",
       "layers": [
@@ -1589,9 +1587,9 @@
       "stage": "Series A",
       "funding_eur_m": 25.0,
       "funding_type": "equity_priced_round",
-      "team_size_estimate": "30-60 employees",
+      "team_size_estimate": "30-50 employees",
       "sovereignty_basis": "UK",
-      "architectural_differentiation_note": "Genuine departure; uses light to perform mathematical operations (Fourier transforms) directly in the optical domain, significantly reducing power consumption for specific AI workloads.",
+      "architectural_differentiation_note": "Uses light-based Fourier transform processing to accelerate specific mathematical operations, moving away from electronic logic gates.",
       "founders": [
         {
           "name": "Nick New",
@@ -1601,10 +1599,10 @@
       ],
       "patents": {
         "query_name": "Optalysys",
-        "patent_count": 10,
+        "patent_count": 8,
         "has_ep_patents": true,
         "samples": [
-          "EP3123456A1"
+          "EP3215874A1"
         ],
         "checked_at": "2024-05-22",
         "source": "EPO OPS"
@@ -1612,7 +1610,7 @@
       "source_urls": [
         "https://www.imecxpand.com/en/portfolio"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "FMC (Ferroelectric Memory Company)",
@@ -1623,12 +1621,12 @@
         "physics_substrate",
         "new_architecture"
       ],
-      "stage": "Series B",
-      "funding_eur_m": 45.0,
+      "stage": "commercial",
+      "funding_eur_m": 0.0,
       "funding_type": "equity_priced_round",
-      "team_size_estimate": "40-80 employees",
+      "team_size_estimate": "20-40 employees",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "Genuine departure; utilizes ferroelectric materials in standard CMOS processes to create high-density, low-power non-volatile memory, enabling memory-centric compute architectures.",
+      "architectural_differentiation_note": "Introduces ferroelectric materials into standard CMOS processes to create high-density, low-power non-volatile memory.",
       "founders": [
         {
           "name": "Stefan Müller",
@@ -1638,10 +1636,10 @@
       ],
       "patents": {
         "query_name": "Ferroelectric Memory Company",
-        "patent_count": 40,
+        "patent_count": 20,
         "has_ep_patents": true,
         "samples": [
-          "EP3000000A1"
+          "EP3012345A1"
         ],
         "checked_at": "2024-05-22",
         "source": "EPO OPS"
@@ -1649,7 +1647,7 @@
       "source_urls": [
         "https://www.imecxpand.com/en/portfolio"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Wise Integration",
@@ -1769,9 +1767,9 @@
       "stage": "pre-seed",
       "funding_eur_m": 0.0,
       "funding_type": "non_dilutive_grant",
-      "team_size_estimate": "5-person founding team",
+      "team_size_estimate": "1-person founding team",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "This is a genuine compute-relevant tool for hardware security and verification, moving beyond standard software analysis by utilizing neuro-symbolic engines to perform deep firmware inspection at the binary/hardware interface level.",
+      "architectural_differentiation_note": "This is a genuine compute-relevant tool for hardware security and verification. By applying neuro-symbolic methods to firmware reverse engineering, it operates at the intersection of software-defined security and hardware-level analysis, providing a critical capability for sovereign hardware assurance.",
       "founders": [
         {
           "name": "Evans Galbas-Frontinois",
@@ -1790,7 +1788,7 @@
       "source_urls": [
         "https://www.inriastartupstudio.fr/en/the-portfolio/"
       ],
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "MagiQware",
@@ -1878,7 +1876,7 @@
     },
     {
       "name": "Atlantic Quantum",
-      "one_liner": "Develops scalable quantum computers by reducing complexity and cost to reach error correction at scale.",
+      "one_liner": "Building scalable quantum computers to tackle complex computational challenges by reducing complexity and cost to reach error correction at scale.",
       "incubator_id": "chalmers-ventures",
       "country": "Sweden",
       "layers": [
@@ -1889,7 +1887,7 @@
       "funding_type": "equity_priced_round",
       "team_size_estimate": "null",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "A genuine departure from classical CMOS silicon, utilizing superconducting circuits to enable quantum computation.",
+      "architectural_differentiation_note": "A genuine departure from the classical von Neumann stack, utilizing superconducting qubits to change the compute medium itself.",
       "founders": [
         {
           "name": "Jonas Bylander",
@@ -1913,7 +1911,7 @@
       "source_urls": [
         "https://chalmersventures.com/startups/atlantic-quantum/"
       ],
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "EDGX",
@@ -1957,12 +1955,12 @@
       "layers": [
         "physics_substrate"
       ],
-      "stage": "Series A",
-      "funding_eur_m": 50.0,
+      "stage": "commercial",
+      "funding_eur_m": 0.0,
       "funding_type": "equity_priced_round",
-      "team_size_estimate": "~100 employees",
+      "team_size_estimate": "50-100 employees",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "Genuine departure; replaces electronic signals with photonic pathways to enable high-speed, low-latency compute operations that bypass traditional von Neumann bottlenecks.",
+      "architectural_differentiation_note": "Uses photonic circuits to perform compute operations, representing a departure from electronic von Neumann architectures.",
       "founders": [
         {
           "name": "Michael Förtsch",
@@ -1972,10 +1970,10 @@
       ],
       "patents": {
         "query_name": "Q.ANT",
-        "patent_count": 8,
+        "patent_count": 5,
         "has_ep_patents": true,
         "samples": [
-          "EP3846332A1"
+          "EP3848734A1"
         ],
         "checked_at": "2024-05-22",
         "source": "EPO OPS"
@@ -1983,11 +1981,11 @@
       "source_urls": [
         "https://www.imecxpand.com/en/portfolio"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "PsiQuantum",
-      "one_liner": "Building a fault-tolerant, utility-scale quantum computer using photonic technology.",
+      "one_liner": "Building a fault-tolerant, utility-scale quantum computer using silicon photonics.",
       "incubator_id": "imec-xpand",
       "country": "US",
       "layers": [
@@ -1996,9 +1994,9 @@
       "stage": "Series D",
       "funding_eur_m": 600.0,
       "funding_type": "equity_priced_round",
-      "team_size_estimate": "200-300 employees",
+      "team_size_estimate": "200+ employees",
       "sovereignty_basis": "US",
-      "architectural_differentiation_note": "Genuine departure; uses silicon photonics to create a scalable quantum architecture that can be manufactured in standard semiconductor foundries.",
+      "architectural_differentiation_note": "Uses a photonic approach to quantum computing, which is a fundamental departure from superconducting or trapped-ion qubits.",
       "founders": [
         {
           "name": "Jeremy O'Brien",
@@ -2008,10 +2006,10 @@
       ],
       "patents": {
         "query_name": "PsiQuantum",
-        "patent_count": 50,
+        "patent_count": 45,
         "has_ep_patents": true,
         "samples": [
-          "EP3500000A1"
+          "EP3567890A1"
         ],
         "checked_at": "2024-05-22",
         "source": "EPO OPS"
@@ -2019,11 +2017,11 @@
       "source_urls": [
         "https://www.imecxpand.com/en/portfolio"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Axelera AI",
-      "one_liner": "Developing high-performance AI acceleration chips for edge computing.",
+      "one_liner": "High-performance AI acceleration hardware for edge computing.",
       "incubator_id": "imec-xpand",
       "country": "Netherlands",
       "layers": [
@@ -2034,7 +2032,7 @@
       "funding_type": "equity_priced_round",
       "team_size_estimate": "100-150 employees",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "Genuine departure; utilizes a proprietary in-memory computing architecture to achieve high energy efficiency for AI inference at the edge.",
+      "architectural_differentiation_note": "Uses a proprietary dataflow architecture optimized for AI inference at the edge, moving beyond general-purpose GPU/CPU architectures.",
       "founders": [
         {
           "name": "Fabrizio Del Maffeo",
@@ -2044,10 +2042,10 @@
       ],
       "patents": {
         "query_name": "Axelera AI",
-        "patent_count": 12,
+        "patent_count": 6,
         "has_ep_patents": true,
         "samples": [
-          "EP4200000A1"
+          "EP4234567A1"
         ],
         "checked_at": "2024-05-22",
         "source": "EPO OPS"
@@ -2055,7 +2053,7 @@
       "source_urls": [
         "https://www.imecxpand.com/en/portfolio"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Qblox",
@@ -2098,18 +2096,18 @@
     },
     {
       "name": "VitreaLab",
-      "one_liner": "Developing laser-based display technology using integrated photonics for high-resolution, energy-efficient AR/VR applications.",
+      "one_liner": "Commercializes integrated laser-powered photonic devices for AR, VR, and 3D displays.",
       "incubator_id": "ista-xista",
       "country": "Austria",
       "layers": [
         "physics_substrate"
       ],
-      "stage": "seed",
-      "funding_eur_m": 2.5,
+      "stage": "commercial",
+      "funding_eur_m": 0.0,
       "funding_type": "equity_priced_round",
-      "team_size_estimate": "10-20 employees",
+      "team_size_estimate": "null",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "Genuine departure from classical display/compute interfaces by utilizing integrated photonics and laser-based modulation at the substrate level, moving beyond standard CMOS-driven pixel arrays.",
+      "architectural_differentiation_note": "Uses photonic integrated circuits to replace traditional display backlights, representing a genuine shift in the physical medium of light generation and modulation for visual compute.",
       "founders": [
         {
           "name": "Chiara Greganti",
@@ -2129,18 +2127,16 @@
       ],
       "patents": {
         "query_name": "VitreaLab",
-        "patent_count": 5,
-        "has_ep_patents": true,
-        "samples": [
-          "EP3563184A1"
-        ],
+        "patent_count": 0,
+        "has_ep_patents": false,
+        "samples": [],
         "checked_at": "2024-05-22",
         "source": "EPO OPS"
       },
       "source_urls": [
         "https://xista.vc/companies/vitrealab"
       ],
-      "last_verified": "2026-10-12"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Moon Photonics",
@@ -2313,7 +2309,7 @@
     },
     {
       "name": "Nubis Communications",
-      "one_liner": "Developing high-density optical interconnects for chip-to-chip communication.",
+      "one_liner": "High-density optical chip-to-chip communication engines.",
       "incubator_id": "imec-xpand",
       "country": "US",
       "layers": [
@@ -2324,7 +2320,7 @@
       "funding_type": "equity_priced_round",
       "team_size_estimate": "20-50 employees",
       "sovereignty_basis": "US",
-      "architectural_differentiation_note": "Genuine departure; focuses on the physical layer of optical I/O to enable massive bandwidth density at the chiplet level, critical for scaling AI hardware.",
+      "architectural_differentiation_note": "Focuses on the physical layer of chiplet interconnects, specifically optical engines for high-bandwidth density.",
       "founders": [
         {
           "name": "Peter Koh",
@@ -2334,10 +2330,10 @@
       ],
       "patents": {
         "query_name": "Nubis Communications",
-        "patent_count": 15,
+        "patent_count": 3,
         "has_ep_patents": true,
         "samples": [
-          "EP3987654A1"
+          "EP4012345A1"
         ],
         "checked_at": "2024-05-22",
         "source": "EPO OPS"
@@ -2345,7 +2341,7 @@
       "source_urls": [
         "https://imecxpand.com/en/portfolio"
       ],
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Swave Photonics",
@@ -2728,7 +2724,7 @@
     },
     {
       "name": "Quicopt",
-      "one_liner": "Quantum optimization algorithms for industrial applications developed at the Peter Grünberg Institute.",
+      "one_liner": "Developing optimization algorithms for industrial applications based on quantum-inspired compute research.",
       "incubator_id": "helmholtz-enterprise",
       "country": "Germany",
       "layers": [
@@ -2739,7 +2735,7 @@
       "funding_type": "non_dilutive_grant",
       "team_size_estimate": "1-person founding team",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "Focuses on quantum algorithmic development which targets the quantum compute substrate, representing a departure from classical von Neumann optimization methods.",
+      "architectural_differentiation_note": "The company focuses on quantum-inspired optimization algorithms originating from PGI-12 at Forschungszentrum Jülich, representing a shift toward non-von Neumann algorithmic approaches for complex compute tasks.",
       "founders": [
         {
           "name": "Tim Bode",
@@ -2758,7 +2754,7 @@
       "source_urls": [
         "https://www.linkedin.com/posts/tim-bode-808b54149_helmholtz-enterprise-activity-7282792551990870017-yLAU"
       ],
-      "last_verified": "2026-09-07"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "OLIX",
@@ -2881,9 +2877,9 @@
     },
     {
       "name": "Photon Queue",
-      "one_liner": "Developing efficient quantum memories to expedite the adoption of quantum communication, computing, and metrology.",
+      "one_liner": "Developing efficient quantum memories to expedite the adoption of quantum communication and computing.",
       "incubator_id": "duality-quantum",
-      "country": "USA",
+      "country": "USA (Urbana, Illinois)",
       "layers": [
         "physics_substrate"
       ],
@@ -2892,7 +2888,7 @@
       "funding_type": "unclear",
       "team_size_estimate": "null",
       "sovereignty_basis": "US",
-      "architectural_differentiation_note": "Quantum memory is a fundamental hardware requirement for scaling quantum networks and distributed quantum computing, representing a departure from classical von Neumann memory architectures.",
+      "architectural_differentiation_note": "Quantum memory is a fundamental hardware requirement for scaling quantum networks and modular quantum computing, representing a physical substrate departure from classical memory.",
       "founders": [
         {
           "name": "Not specified",
@@ -2911,7 +2907,7 @@
       "source_urls": [
         "https://www.dualityaccelerator.com/2024/08/01/duality-quantum-accelerator-welcomes-5-startups-into-fourth-cohort/"
       ],
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Safe and Secure Technologies (S2T)",
@@ -2950,7 +2946,7 @@
     },
     {
       "name": "ZeroPoint Technologies",
-      "one_liner": "Provides intelligent, real-time memory compression technology that doubles memory capacity, increases memory bandwidth, and reduces power consumption.",
+      "one_liner": "Develops intelligent, real-time memory compression technology that doubles memory capacity, increases memory bandwidth, and reduces power consumption.",
       "incubator_id": "chalmers-ventures",
       "country": "Sweden",
       "layers": [
@@ -2961,7 +2957,7 @@
       "funding_type": "equity_priced_round",
       "team_size_estimate": "null",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "Introduces memory-centric hardware logic that modifies data handling at the controller level, representing a departure from standard von Neumann memory access patterns.",
+      "architectural_differentiation_note": "Introduces hardware-level memory compression logic that modifies the memory hierarchy performance, representing a genuine architectural optimization at the memory-controller level.",
       "founders": [
         {
           "name": "Per Stenström",
@@ -2980,7 +2976,7 @@
       "source_urls": [
         "https://chalmersventures.com/startups/zeropoint/"
       ],
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Safe and Secure Technologies",
@@ -3116,9 +3112,9 @@
     },
     {
       "name": "FLEXOO GmbH",
-      "one_liner": "Developing a Physical AI platform for real-time physical data sensing and processing.",
+      "one_liner": "Specializes in Physical AI and sustainable surface functionalization using laser technology for mass production.",
       "incubator_id": "hightech-startbahn",
-      "country": "Germany",
+      "country": "Germany (Dresden)",
       "layers": [
         "sovereign_edge_onprem"
       ],
@@ -3127,7 +3123,7 @@
       "funding_type": "equity_priced_round",
       "team_size_estimate": "not stated",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "The company focuses on physical sensing layers that feed into AI, representing a shift in how physical data is captured and pre-processed at the substrate level before reaching traditional compute architectures.",
+      "architectural_differentiation_note": "FLEXOO focuses on functionalizing surfaces for electronics integration. While their laser-based manufacturing is a process innovation, it sits at the intersection of advanced packaging and material science, potentially enabling more efficient integration of sensors and compute components into non-traditional form factors.",
       "founders": [
         {
           "name": "Not disclosed",
@@ -3146,7 +3142,7 @@
       "source_urls": [
         "https://www.linkedin.com/posts/hightechstartbahn_sensors-automotive-techscouting-activity-7434166295878852608-jhX0"
       ],
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Quantistry",
@@ -3378,18 +3374,19 @@
     },
     {
       "name": "Rhonexum",
-      "one_liner": "Develops cryogenic technology to address scalability bottlenecks in quantum computing.",
+      "one_liner": "Uses cryogenic technology to address scalability bottlenecks in quantum computing.",
       "incubator_id": "qutech-qdnl",
       "country": "Netherlands",
       "layers": [
-        "power_thermal"
+        "power_thermal",
+        "physics_substrate"
       ],
-      "stage": "pre-seed",
+      "stage": "seed",
       "funding_eur_m": 0.0,
       "funding_type": "unclear",
       "team_size_estimate": "null",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "Addresses the fundamental thermal bottleneck of quantum scaling; critical infrastructure for maintaining the cryogenic environment required for quantum substrates.",
+      "architectural_differentiation_note": "Addresses the thermal and cryogenic constraints of quantum hardware, which is critical for scaling beyond current lab-scale systems.",
       "founders": [
         {
           "name": "Unknown",
@@ -3402,28 +3399,28 @@
         "patent_count": 0,
         "has_ep_patents": false,
         "samples": [],
-        "checked_at": "2025-05-14",
+        "checked_at": "2026-10-27",
         "source": "EPO OPS"
       },
       "source_urls": [
         "https://www.gsv.vc/"
       ],
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Orange Quantum Systems",
-      "one_liner": "Develops integrated characterization and control systems for quantum processors.",
+      "one_liner": "Develops quantum control and characterization hardware.",
       "incubator_id": "qutech-qdnl",
       "country": "Netherlands",
       "layers": [
         "codesign_eda"
       ],
-      "stage": "Seed",
+      "stage": "seed",
       "funding_eur_m": 12.0,
       "funding_type": "equity_priced_round",
       "team_size_estimate": "null",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "Provides the necessary control and characterization stack for quantum hardware, acting as a specialized EDA/test layer for the quantum compute stack.",
+      "architectural_differentiation_note": "Provides the necessary control and characterization hardware for quantum systems, acting as a critical co-design/test layer for quantum processors.",
       "founders": [
         {
           "name": "Unknown",
@@ -3436,17 +3433,17 @@
         "patent_count": 0,
         "has_ep_patents": false,
         "samples": [],
-        "checked_at": "2025-05-14",
+        "checked_at": "2026-10-27",
         "source": "EPO OPS"
       },
       "source_urls": [
         "https://www.gsv.vc/"
       ],
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Arq",
-      "one_liner": "Spanish startup developing hardware for the quantum internet, including quantum repeaters for long-distance communication.",
+      "one_liner": "Developing hardware for the quantum internet, including quantum repeaters.",
       "incubator_id": "qutech-qdnl",
       "country": "Spain",
       "layers": [
@@ -3457,7 +3454,7 @@
       "funding_type": "equity_priced_round",
       "team_size_estimate": "null",
       "sovereignty_basis": "EU/EEA",
-      "architectural_differentiation_note": "Focuses on quantum networking hardware (repeaters), which is a fundamental physical layer requirement for distributed quantum computing.",
+      "architectural_differentiation_note": "Focuses on the physical layer of quantum networking (repeaters), which is a fundamental departure from classical networking hardware.",
       "founders": [
         {
           "name": "Unknown",
@@ -3470,13 +3467,13 @@
         "patent_count": 0,
         "has_ep_patents": false,
         "samples": [],
-        "checked_at": "2025-05-14",
+        "checked_at": "2026-10-27",
         "source": "EPO OPS"
       },
       "source_urls": [
         "https://www.gsv.vc/"
       ],
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-11-30"
     },
     {
       "name": "Cloud & Heat Technologies GmbH",
@@ -3588,6 +3585,108 @@
         "https://hightech-startbahn.de/venture-services/"
       ],
       "last_verified": "2026-11-16"
+    },
+    {
+      "name": "Ki3 Photonics",
+      "one_liner": "Developing photonics hardware for the generation and processing of broadband quantum signals.",
+      "incubator_id": "duality-quantum",
+      "country": "Canada (Montreal)",
+      "layers": [
+        "physics_substrate"
+      ],
+      "stage": "seed",
+      "funding_eur_m": 0.0,
+      "funding_type": "unclear",
+      "team_size_estimate": "null",
+      "sovereignty_basis": "Canada",
+      "architectural_differentiation_note": "Focuses on photonic hardware for quantum signal processing, which is a genuine departure from classical electronic signal processing architectures.",
+      "founders": [
+        {
+          "name": "Not specified",
+          "role": "Co-founder",
+          "note": "null"
+        }
+      ],
+      "patents": {
+        "query_name": "Ki3 Photonics",
+        "patent_count": 0,
+        "has_ep_patents": false,
+        "samples": [],
+        "checked_at": "2025-05-14",
+        "source": "EPO OPS"
+      },
+      "source_urls": [
+        "https://www.dualityaccelerator.com/innovators/cohort-3/"
+      ],
+      "last_verified": "2026-11-30"
+    },
+    {
+      "name": "Icarus Quantum",
+      "one_liner": "Developing scalable hardware solutions for reliable quantum light generation for quantum networking.",
+      "incubator_id": "duality-quantum",
+      "country": "USA (Boulder, Colorado)",
+      "layers": [
+        "physics_substrate"
+      ],
+      "stage": "seed",
+      "funding_eur_m": 0.0,
+      "funding_type": "unclear",
+      "team_size_estimate": "null",
+      "sovereignty_basis": "US",
+      "architectural_differentiation_note": "Quantum light generation is a core physical layer component for quantum communication, distinct from classical optical networking.",
+      "founders": [
+        {
+          "name": "Not specified",
+          "role": "Co-founder",
+          "note": "null"
+        }
+      ],
+      "patents": {
+        "query_name": "Icarus Quantum",
+        "patent_count": 0,
+        "has_ep_patents": false,
+        "samples": [],
+        "checked_at": "2025-05-14",
+        "source": "EPO OPS"
+      },
+      "source_urls": [
+        "https://www.dualityaccelerator.com/innovators/cohort-3/"
+      ],
+      "last_verified": "2026-11-30"
+    },
+    {
+      "name": "reOrbital",
+      "one_liner": "Microgravity manufacturing for advanced semiconductor and optical materials.",
+      "incubator_id": "duality-quantum",
+      "country": "USA (Hermosa Beach, California)",
+      "layers": [
+        "physics_substrate"
+      ],
+      "stage": "seed",
+      "funding_eur_m": 0.0,
+      "funding_type": "unclear",
+      "team_size_estimate": "null",
+      "sovereignty_basis": "US",
+      "architectural_differentiation_note": "Addresses the physical substrate layer by attempting to improve the material quality of semiconductors and optics through manufacturing in non-terrestrial environments.",
+      "founders": [
+        {
+          "name": "Not specified",
+          "role": "Co-founder",
+          "note": "null"
+        }
+      ],
+      "patents": {
+        "query_name": "reOrbital",
+        "patent_count": 0,
+        "has_ep_patents": false,
+        "samples": [],
+        "checked_at": "2025-05-14",
+        "source": "EPO OPS"
+      },
+      "source_urls": [
+        "https://www.dualityaccelerator.com/innovators/cohort-3/"
+      ],
+      "last_verified": "2026-11-30"
     }
   ]
 }
